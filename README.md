@@ -1,6 +1,6 @@
-# security-ideation — stigmergy fork
+# apiary-stigmergy — stigmergy fork
 
-> **This is the stigmergy fork** of [security-ideation](https://github.com/thec0mmrade/security-ideation) — the experimental history of the stigmergy layer (commons, fan-out protocol, comparison rounds). **Its mature content has been merged into the upstream skill** (commons, fan-out, scope rules, and post-publication track record all live there now); this fork is preserved as the provenance record and remains available for further experimentation without touching the canonical skill.
+> **This is the stigmergy fork** of [apiary](https://github.com/thec0mmrade/apiary) — the experimental history of the stigmergy layer (commons, fan-out protocol, comparison rounds). **Its mature content has been merged into the upstream skill** (commons, fan-out, scope rules, and post-publication track record all live there now); this fork is preserved as the provenance record and remains available for further experimentation without touching the canonical skill.
 
 A methodology skill for conducting **novel security research** — inventing new attack techniques, testing them at scale, weaponizing proven findings, and cascading discoveries into further research — built for AI-driven research loops (OpenCode/Claude-style agents) with a human researcher at the cascade.
 
@@ -44,7 +44,7 @@ After seeding, the commons was exercised in a controlled comparison and two full
 Copy (or symlink) the folder into your agent's skill directory, e.g.:
 
 ```bash
-cp -r security-ideation ~/.config/opencode/skills/
+cp -r apiary ~/.config/opencode/skills/
 ```
 
 The skill triggers on research-intent prompts ("find novel desync triggers", "hunt for exploitable bugs in X", "run a research cascade") and adapts to any stateful protocol or source-available target.
