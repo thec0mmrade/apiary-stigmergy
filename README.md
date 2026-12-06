@@ -1,6 +1,6 @@
 # security-ideation — stigmergy fork
 
-> **This is the stigmergy fork** of [security-ideation](https://github.com/thec0mmrade/security-ideation): the same methodology plus a **cross-project pheromone commons** — `commons/` — where every research run deposits typed, falsifiable traces (verified facts, closed paths with kill reasons, yield gradients, dated leads) that future sessions inherit. See `references/stigmergy.md` for the trace protocol and `commons/` for the seeded fields (bootstrapped from the skill's validation campaign against Redis, memcached, and HTTP desync).
+> **This is the stigmergy fork** of [security-ideation](https://github.com/thec0mmrade/security-ideation) — the experimental history of the stigmergy layer (commons, fan-out protocol, comparison rounds). **Its mature content has been merged into the upstream skill** (commons, fan-out, scope rules, and post-publication track record all live there now); this fork is preserved as the provenance record and remains available for further experimentation without touching the canonical skill.
 
 A methodology skill for conducting **novel security research** — inventing new attack techniques, testing them at scale, weaponizing proven findings, and cascading discoveries into further research — built for AI-driven research loops (OpenCode/Claude-style agents) with a human researcher at the cascade.
 
