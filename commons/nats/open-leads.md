@@ -12,3 +12,15 @@
 ## Decayed
 
 (none yet)
+
+## ACL-round seeds (2026-12-06 — r2-warm)
+
+- **2026-12-06 · A-R2W-001 (TOP LEAD, static work, no probes)**: empty-token publish destination — `PUB secret..x` accepted, permission-unmatched, tree-undeliverable. Question: is there ANY subject form that is tree-DELIVERABLE but permission-UNMATCHED? Settle by static read of validation ordering (processPub → pedantic check → pubAllowed → tree insert) in 2.15.3. This instance's deny held only because the empty-token form fails delivery.
+- **2026-12-06 · subscribe-deny configs (I1, needs a second container config)**: subscribe-time-check vs delivery-time-filtering question is config-untestable here (no subscribe deny). Untested, not refuted.
+- **2026-12-06 · multi-account / export-import ACL semantics**: account-boundary coupling unreachable on this single-account instance.
+- **2026-12-06 · deep-nested CONNECT JSON under auth**: depth still blocked by control-line size; static read only.
+
+## Resolved (from this round)
+
+- **O-1 (partially resolved)**: refuted for publish-only deny on a single-account instance across 10 publish shapes ×2 reps; NOT refuted for subscribe-deny configs, multi-account, or export/import.
+- **O-6 (resolved)**: queue-group distribution normal.
